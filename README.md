@@ -3,7 +3,7 @@
 MDI & Associates preliminary roof truss calculator (single-file index.html, GitHub Pages).
 
 ## Truss types
-Common/Fink, Howe, King Post, Queen Post, Attic, Mono, Vaulted Ceiling (Scissor), and **Architectural (heavy timber)**: exposed patio/porch trusses in 4x6 through 8x12 timbers. The architectural type covers:
+Common/Fink, Howe, King Post, King Post w/ Struts (Fan – king post + 2 diagonal struts from the bottom-chord centre to the top-chord midpoints, patio/gable look), Queen Post, Attic, Mono, Vaulted Ceiling (Scissor), and **Architectural (heavy timber)**: exposed patio/porch trusses in 4x6 through 8x12 timbers. The architectural type covers:
 - **Patterns:** king post, king post with struts, queen post, or Howe open web.
 - **Spacing:** trusses at 4–12 ft o.c., with purlins bracing the top chord.
 - **NDS 2018 values:**
